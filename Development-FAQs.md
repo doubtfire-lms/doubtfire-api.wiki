@@ -46,3 +46,6 @@ If you run into issues with this, probably best to ask on the [Slack team chat](
 
 **Note: You will need to have LaTeX installed for this as well as [Python pygments](http://pygments.org).** We suggest using the [TeXLive](http://www.tug.org/texlive/) distribution.
 
+# Where can I view all API documentation?
+
+API endpoints are hosted at **[http://localhost:3000/api/docs/](http://localhost:3000/api/docs/)** when the server is running.
