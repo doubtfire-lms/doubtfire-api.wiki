@@ -33,3 +33,16 @@ Useful usernames are:
 - Student users:
   - `student_0`
   - `student_1`
+
+# How do I generate PDFs?
+
+After uploading documents to Doubtfire, you need to run the PDF generation script. This is run using the generate PDFs Rake task:
+
+```
+$ rake submission:generate_pdfs
+```
+
+If you run into issues with this, probably best to ask on the [Slack team chat](http://doubtfire.slack.com).
+
+**Note: You will need to have LaTeX installed for this as well as [Python pygments](http://pygments.org).** We suggest using the [TeXLive](http://www.tug.org/texlive/) distribution.
+
