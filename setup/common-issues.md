@@ -1,5 +1,7 @@
-# Common issues with install.
+# Common issues with install
+
 ## MacOS
+
 ### Bundle resolutions
 
 You may encounter build issues when using Homebrew/Homebrew Cask to install dependencies. Some resolutions to these are listed below:

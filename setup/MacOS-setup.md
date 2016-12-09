@@ -1,6 +1,6 @@
-### Installing Doubtfire on OS X
+# Installing Doubtfire on OS X
 
-#### 1. Install Homebrew and Homebrew Cask
+## 1. Install Homebrew and Homebrew Cask
 
 Install [Homebrew](http://brew.sh) for easy package management, if you haven't already, as well as [Homebrew Cask](http://caskroom.io):
 
@@ -9,7 +9,7 @@ $ ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/maste
 $ brew install caskroom/cask/brew-cask
 ```
 
-#### 2. Install rbenv and ruby-build
+### 2. Install rbenv and ruby-build
 
 Install [rbenv](https://github.com/sstephenson/rbenv) and ruby-build:
 
@@ -35,7 +35,7 @@ Now install Ruby v2.3.1:
 $ rbenv install 2.3.1
 ```
 
-#### 3. Install Postgres
+### 3. Install Postgres
 
 Install the [Postgres App](http://postgresapp.com):
 
@@ -56,7 +56,7 @@ Create the Doubfire user the following at the Postgres prompt:
 CREATE ROLE itig WITH CREATEDB PASSWORD 'd872$dh' LOGIN;
 ```
 
-#### 4. Install native tools
+### 4. Install native tools
 
 Install `imagemagick`, `libmagic` and `ghostscript` using Homebrew:
 
@@ -70,7 +70,7 @@ You will also need to install the Python `pygments` package:
 $ sudo easy_install Pygments
 ```
 
-#### 5. Install Doubtfire API dependencies
+### 5. Install Doubtfire API dependencies
 
 Clone project and change your working directory to the api:
 
@@ -107,26 +107,66 @@ Then install Doubtfire API dependencies using [bundler](http://bundler.io):
 ```
 $ gem install bundler
 $ rbenv rehash
-$ bundle install --without production
+$ bundle install --without production replica
 ```
 
+### 6. Create and populate Doubtfire
 
-#### 6. Create and populate Doubtfire development databases
+#### Database Population
 
 Whilst still in the Doubtfire API project root, execute:
 
 ```
 $ rake db:create
+```
+
+You can choose to populate the database with some fake test data using:
+
+```
 $ rake db:populate
 ```
 
-#### 7. Get it up and running!
+## PDF Generation Prerequisites
 
-Run the Rails server and check the API is up by viewing Grape Swagger documentation:
+PDF generation requires [LaTeX](https://en.wikipedia.org/wiki/LaTeX) to be installed. If you do not install LaTeX and execute the `submission:generate_pdfs` task, you will encounter errors.
+
+Install LaTeX on your platform before running this task. We suggest using [TeXLive](https://www.tug.org/texlive/) to install LaTeX. Please ensure you download and install a TeXLive distribution **from 2016 onwards**.
+
+### Installing LaTeX on OS X
+
+For OS X with Homebrew Cask, use:
 
 ```
-$ rails s
-$ open http://localhost:3000/api/docs/
+$ brew cask install mactex
 ```
 
-You should see all the Doubtfire endpoints at **[http://localhost:3000/api/docs/](http://localhost:3000/api/docs/)**, which means the API is running.
+For OS X without Homebrew, download and install the [MacTeX distribution](http://www.tug.org/mactex/mactex-download.html).
+
+A note especially for OS X users who have installed LaTeX under El Capitan, your installation will be under `/Library/TeX/texbin`. This **needs to be added to the `PATH`**:
+
+```
+$ echo "export PATH=$PATH:/Library/TeX/texbin" >> ~/.bashrc
+```
+
+or, if using zsh:
+
+```
+$ echo "export PATH=$PATH:/Library/TeX/texbin" >> ~/.zshrc
+```
+
+Refer to [this artcile](http://www.tug.org/mactex/elcapitan.html) for more about MacTeX installs on El Capitan.
+
+### Check your PATH for Linux and OS X
+
+After installing LaTeX, you must ensure the following are listed on the `PATH`:
+
+```
+$ which convert
+/usr/local/bin/convert
+$ which pygmentize
+/usr/local/bin/pygmentize
+$ which pdflatex
+/Library/TeX/texbin/pdflatex
+```
+
+If any of the following are not found, then you will need to double check your installation and ensure the binaries are on the `PATH`. If they are not installed correctly, refer to the install native tools section for [OS X](#4-install-native-tools) and [Linux](#4-install-native-tools-1) and ensure the native tools are installing properly.
