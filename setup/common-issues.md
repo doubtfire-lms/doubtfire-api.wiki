@@ -1,8 +1,10 @@
-##### Bundle resolutions
+# Common issues with install.
+## MacOS
+### Bundle resolutions
 
 You may encounter build issues when using Homebrew/Homebrew Cask to install dependencies. Some resolutions to these are listed below:
 
-###### eventmachine
+#### eventmachine
 
 The `eventmachine` gem cannot find `openssl/ssl.h` when compiling with native extensions:
 
@@ -30,7 +32,7 @@ $ bundle config build.eventmachine --with-cppflags=-I/usr/local/opt/openssl/incl
 
 Then try installing dependencies again.
 
-###### pg
+#### pg
 
 The `pg` gem cannot find `pg_config` when compiling with native extensions:
 
@@ -65,7 +67,7 @@ $ bundle config build.pg --with-pg-config=/Applications/Postgres.app/Contents/Ve
 
 Then try installing dependencies again.
 
-###### ruby-filemagic
+#### ruby-filemagic
 
 The `ruby-filemagic` gem cannot find `libmagic` libraries when compiling with native extensions:
 
@@ -88,6 +90,39 @@ To resolve, add the following to your global bundle config:
 
 ```
 $ bundle config build.ruby-filemagic --with-magic-include=/usr/local/include --with-magic-lib=/usr/local/opt/libmagic/lib
+```
+
+Then try installing dependencies again.
+
+## Linux
+
+### Bundle resolutions
+
+You may encounter issues when trying to install bundle dependencies.
+
+#### ruby-filemagic
+
+The `ruby-filemagic` gem cannot find `libmagic` libraries when compiling with native extensions:
+
+```
+Installing ruby-filemagic 0.6.0 with native extensions
+
+Gem::Installer::ExtensionBuildError: ERROR: Failed to build gem native extension.
+
+    /Users/[User]/.rbenv/versions/2.3.1/bin/ruby extconf.rb
+checking for magic_open() in -lmagic... no
+checking for magic.h... no
+*** ERROR: missing required library to compile this module
+*** extconf.rb failed ***
+Could not create Makefile due to some reason, probably lack of necessary
+libraries and/or headers.  Check the mkmf.log file for more details.  You may
+need configuration options.
+```
+
+To resolve, add the following to your global bundle config:
+
+```
+$ bundle config build.ruby-filemagic --with-magic-include=/usr/local/include --with-magic-lib=/usr/lib
 ```
 
 Then try installing dependencies again.
