@@ -4,16 +4,16 @@
 
 Download and install [Docker](https://www.docker.com), [Docker Machine](https://docs.docker.com/machine/) and [Docker Compose](https://docs.docker.com/machine/install-machine/) for your platform:
 
-### OS X
+### macOS
 
-For OS X with [Homebrew](http://brew.sh) and [Homebrew Cask](http://caskroom.io) installed, run:
+For macOS with [Homebrew](http://brew.sh) and [Homebrew Cask](http://caskroom.io) installed, run:
 
 ```
 $ brew cask install virtualbox
 $ brew install docker docker-machine docker-compose
 ```
 
-For OS X without Homebrew installed, you can download the [Docker toolbox](https://www.docker.com/toolbox) instead.
+For macOS without Homebrew installed, you can download the [Docker toolbox](https://www.docker.com/toolbox) instead.
 
 ### Linux
 
@@ -64,7 +64,7 @@ $ overcommit --sign
 
 If `gem` fails, you should ensure Ruby is installed on your system:
 
-- **OS X**: ruby comes installed with OS X
+- **macOS**: ruby comes installed with macOS
 - **Linux**: try installing using `apt-get install ruby-full`
 - **Windows**: try [RubyInstaller](http://rubyinstaller.org)
 
