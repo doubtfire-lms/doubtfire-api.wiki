@@ -6,9 +6,9 @@
 - [PDF Generation Prerequisites](#pdf-generation-prerequisites)
 - [Installing LaTeX](#installing-latex)
     - [For macOS with Homebrew Cask](#for-macos-with-homebrew-cask)
-- [For Linux with apt-get](#for-linux-with-apt-get)
-    - [Check your PATH for Linux and macOS](#check-your-path-for-linux-and-macos)
-- [For Docker](#for-docker)
+    - [For Linux with apt-get](#for-linux-with-apt-get)
+        - [Check your PATH for Linux and macOS](#check-your-path-for-linux-and-macos)
+    - [For Docker](#for-docker)
 
 <!-- /TOC -->
 
@@ -42,13 +42,13 @@ $ echo "export PATH=$PATH:/Library/TeX/texbin" >> ~/.zshrc
 
 Refer to [this artcile](http://www.tug.org/mactex/elcapitan.html) for more about MacTeX installs on El Capitan.
 
-# For Linux with apt-get
+## For Linux with apt-get
 
 ```
 $ apt-get install texlive-full
 ```
 
-## Check your PATH for Linux and macOS
+### Check your PATH for Linux and macOS
 
 After installing LaTeX, you must ensure the following are listed on the `PATH`:
 
@@ -63,7 +63,7 @@ $ which pdflatex
 
 If any of the following are not found, then you will need to double check your installation and ensure the binaries are on the `PATH`. If they are not installed correctly, refer to the install native tools section for [macOS](#4-install-native-tools) and [Linux](#4-install-native-tools-1) and ensure the native tools are installing properly.
 
-# For Docker
+## For Docker
 
 By default, LaTeX is not installed within the Doubtfire API container to save time and space.
 
