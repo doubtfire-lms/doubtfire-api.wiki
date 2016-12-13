@@ -1,5 +1,3 @@
-# Installing Doubtfire on OS X
-
 ## 1. Install Homebrew and Homebrew Cask
 
 Install [Homebrew](http://brew.sh) for easy package management, if you haven't already, as well as [Homebrew Cask](http://caskroom.io):
