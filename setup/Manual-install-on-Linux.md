@@ -177,4 +177,4 @@ $ rake db:populate
 
 # Generating PDFs
 
-See:[Generating PDFs] (https://github.com/doubtfire-lms/doubtfire-api/wiki/setup/Generating-PDFs)
+See:[Generating PDFs] (https://github.com/doubtfire-lms/doubtfire-api/Generating-PDFs)
