@@ -7,8 +7,8 @@
 - [Installing LaTeX](#installing-latex)
     - [For macOS with Homebrew Cask](#for-macos-with-homebrew-cask)
 - [For Linux with apt-get](#for-linux-with-apt-get)
-- [For Docker](#for-docker)
     - [Check your PATH for Linux and macOS](#check-your-path-for-linux-and-macos)
+- [For Docker](#for-docker)
 
 <!-- /TOC -->
 
@@ -48,16 +48,6 @@ Refer to [this artcile](http://www.tug.org/mactex/elcapitan.html) for more about
 $ apt-get install texlive-full
 ```
 
-# For Docker
-
-By default, LaTeX is not installed within the Doubtfire API container to save time and space.
-
-Should you need to install LaTeX within the container run:
-
-```
-$ docker-compose -p doubtfire run api "bash -c 'apt-get update && apt-get install texlive-full'"
-```
-
 ## Check your PATH for Linux and macOS
 
 After installing LaTeX, you must ensure the following are listed on the `PATH`:
@@ -72,3 +62,13 @@ $ which pdflatex
 ```
 
 If any of the following are not found, then you will need to double check your installation and ensure the binaries are on the `PATH`. If they are not installed correctly, refer to the install native tools section for [macOS](#4-install-native-tools) and [Linux](#4-install-native-tools-1) and ensure the native tools are installing properly.
+
+# For Docker
+
+By default, LaTeX is not installed within the Doubtfire API container to save time and space.
+
+Should you need to install LaTeX within the container run:
+
+```
+$ docker-compose -p doubtfire run api "bash -c 'apt-get update && apt-get install texlive-full'"
+```
