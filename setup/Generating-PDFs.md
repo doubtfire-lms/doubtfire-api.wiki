@@ -7,7 +7,7 @@
 - [Installing LaTeX](#installing-latex)
     - [For macOS with Homebrew Cask](#for-macos-with-homebrew-cask)
     - [For Linux with apt-get](#for-linux-with-apt-get)
-        - [Check your PATH for Linux and macOS](#check-your-path-for-linux-and-macos)
+    - [Check your PATH for Linux and macOS](#check-your-path-for-linux-and-macos)
     - [For Docker](#for-docker)
 
 <!-- /TOC -->
@@ -48,7 +48,7 @@ Refer to [this artcile](http://www.tug.org/mactex/elcapitan.html) for more about
 $ apt-get install texlive-full
 ```
 
-### Check your PATH for Linux and macOS
+## Check your PATH for Linux and macOS
 
 After installing LaTeX, you must ensure the following are listed on the `PATH`:
 
