@@ -1,4 +1,13 @@
-# Install
+<!-- TOC -->
+
+- [Installing the Doubtfire Development Environment](#installing-the-doubtfire-development-environment)
+    - [Install script](#install-script)
+    - [Manual Install](#manual-install)
+    - [Common issues](#common-issues)
+
+<!-- /TOC -->
+
+# Installing the Doubtfire Development Environment
 
 ## Install script
 You can run our setup script for either MacOS or Linux found in the root of the [main repo](https://www.github.com/doubtfire-lms/doubtfire-api).
