@@ -1,5 +1,3 @@
-# Common issues with install
-
 ## MacOS
 
 ### Bundle resolutions
