@@ -1,3 +1,15 @@
+# Table of Contents
+
+<!-- TOC -->
+
+- [Table of Contents](#table-of-contents)
+- [How do I populate the database with test data?](#how-do-i-populate-the-database-with-test-data)
+- [How do I log in?](#how-do-i-log-in)
+- [How do I generate PDFs?](#how-do-i-generate-pdfs)
+- [Where can I view all API documentation?](#where-can-i-view-all-api-documentation)
+
+<!-- /TOC -->
+
 # How do I populate the database with test data?
 
 Run the database population rake task:

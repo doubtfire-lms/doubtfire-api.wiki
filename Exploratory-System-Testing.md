@@ -1,3 +1,33 @@
+# Table of Contents
+
+<!-- TOC -->
+
+- [Table of Contents](#table-of-contents)
+- [Unit Administration](#unit-administration)
+    - [Creating a new unit](#creating-a-new-unit)
+    - [Modify existing unit](#modify-existing-unit)
+        - [Basic unit details](#basic-unit-details)
+        - [Learning Outcomes](#learning-outcomes)
+        - [Staff](#staff)
+        - [Tutorials](#tutorials)
+        - [Students](#students)
+        - [Tasks](#tasks)
+        - [Task Alignment](#task-alignment)
+        - [Group Sets](#group-sets)
+- [User Administration](#user-administration)
+- [Teaching View](#teaching-view)
+    - [Feedback](#feedback)
+    - [Portfolio marking](#portfolio-marking)
+    - [Portfolio marking](#portfolio-marking)
+- [Student View](#student-view)
+    - [Dashboard](#dashboard)
+    - [Tasks](#tasks)
+    - [Unit settings](#unit-settings)
+    - [ILO Alignment](#ilo-alignment)
+    - [Portfolio Generation](#portfolio-generation)
+
+<!-- /TOC -->
+
 This document guides as a way to execute basic exploratory testing of Doubtfire during major API/UI updates. You can duplicate this Markdown file and check off each feature as you go.
 
 # Unit Administration

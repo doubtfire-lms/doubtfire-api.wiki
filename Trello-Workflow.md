@@ -1,3 +1,22 @@
+# Table of Contents
+
+<!-- TOC -->
+
+- [Table of Contents](#table-of-contents)
+- [Boards](#boards)
+    - [Doubtfire Backlog Board](#doubtfire-backlog-board)
+    - [General Development](#general-development)
+- [Workflow Processes](#workflow-processes)
+    - [Prepare cards for a sprint](#prepare-cards-for-a-sprint)
+    - [Progressing the card](#progressing-the-card)
+        - [In Progress](#in-progress)
+        - [In Testing](#in-testing)
+        - [In Internal Review](#in-internal-review)
+        - [In Open Pull Request](#in-open-pull-request)
+        - [Done](#done)
+
+<!-- /TOC -->
+
 <a href="https://trello.com/doubtfire">
   <img alt="Trello Task Management" src="http://puu.sh/nrLdT/f1abbaa9db.png">
 </a>

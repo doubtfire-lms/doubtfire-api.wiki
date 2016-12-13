@@ -1,10 +1,26 @@
-## MacOS
+# Table of Contents
 
-### Bundle resolutions
+<!-- TOC -->
+
+- [Table of Contents](#table-of-contents)
+- [MacOS](#macos)
+    - [Bundle resolutions](#bundle-resolutions)
+        - [eventmachine](#eventmachine)
+        - [pg](#pg)
+        - [ruby-filemagic](#ruby-filemagic)
+- [Linux](#linux)
+    - [Bundle resolutions](#bundle-resolutions)
+        - [ruby-filemagic](#ruby-filemagic)
+
+<!-- /TOC -->
+
+# MacOS
+
+## Bundle resolutions
 
 You may encounter build issues when using Homebrew/Homebrew Cask to install dependencies. Some resolutions to these are listed below:
 
-#### eventmachine
+### eventmachine
 
 The `eventmachine` gem cannot find `openssl/ssl.h` when compiling with native extensions:
 
@@ -32,7 +48,7 @@ $ bundle config build.eventmachine --with-cppflags=-I/usr/local/opt/openssl/incl
 
 Then try installing dependencies again.
 
-#### pg
+### pg
 
 The `pg` gem cannot find `pg_config` when compiling with native extensions:
 
@@ -67,7 +83,7 @@ $ bundle config build.pg --with-pg-config=/Applications/Postgres.app/Contents/Ve
 
 Then try installing dependencies again.
 
-#### ruby-filemagic
+### ruby-filemagic
 
 The `ruby-filemagic` gem cannot find `libmagic` libraries when compiling with native extensions:
 
@@ -94,13 +110,13 @@ $ bundle config build.ruby-filemagic --with-magic-include=/usr/local/include --w
 
 Then try installing dependencies again.
 
-## Linux
+# Linux
 
-### Bundle resolutions
+## Bundle resolutions
 
 You may encounter issues when trying to install bundle dependencies.
 
-#### ruby-filemagic
+### ruby-filemagic
 
 The `ruby-filemagic` gem cannot find `libmagic` libraries when compiling with native extensions:
 

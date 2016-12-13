@@ -1,5 +1,8 @@
+# Table of Contents
+
 <!-- TOC -->
 
+- [Table of Contents](#table-of-contents)
 - [1. Install rbenv and ruby-build](#1-install-rbenv-and-ruby-build)
 - [2. Install Postgres](#2-install-postgres)
 - [3. Install native tools](#3-install-native-tools)
@@ -8,8 +11,7 @@
     - [ruby-filemagic](#ruby-filemagic)
 - [6. Create and populate Doubtfire](#6-create-and-populate-doubtfire)
     - [Database Population](#database-population)
-- [PDF Generation Prerequisites](#pdf-generation-prerequisites)
-    - [Installing LaTeX on macOS](#installing-latex-on-macos)
+- [Generating PDFs](#generating-pdfs)
 
 <!-- /TOC -->
 
@@ -172,12 +174,7 @@ You can choose to populate the database with some fake test data using:
 ```
 $ rake db:populate
 ```
-# PDF Generation Prerequisites
 
-PDF generation requires [LaTeX](https://en.wikipedia.org/wiki/LaTeX) to be installed. If you do not install LaTeX and execute the `submission:generate_pdfs` task, you will encounter errors.
+# Generating PDFs
 
-Install LaTeX on your platform before running this task. We suggest using [TeXLive](https://www.tug.org/texlive/) to install LaTeX. Please ensure you download and install a TeXLive distribution **from 2016 onwards**.
-
-## Installing LaTeX on macOS
-
-See:[Installing-LaTeX] (https://github.com/doubtfire-lms/doubtfire-api/wiki/Installing-LaTeX)
+See:[Generating PDFs] (https://github.com/doubtfire-lms/doubtfire-api/wiki/setup/Generating-PDFs)

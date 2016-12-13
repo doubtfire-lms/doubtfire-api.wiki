@@ -1,3 +1,27 @@
+# Table of Contents
+
+<!-- TOC -->
+
+- [Table of Contents](#table-of-contents)
+- [Getting started via Docker](#getting-started-via-docker)
+    - [1. Install Docker](#1-install-docker)
+        - [macOS](#macos)
+        - [Linux](#linux)
+        - [Windows](#windows)
+    - [2. Create the virtual machine](#2-create-the-virtual-machine)
+    - [3. Clone Repos](#3-clone-repos)
+    - [4. Starting Doubtfire](#4-starting-doubtfire)
+    - [5. Stopping Doubtfire](#5-stopping-doubtfire)
+    - [6. For future reference...](#6-for-future-reference)
+        - [Attaching to the Doubtfire containers](#attaching-to-the-doubtfire-containers)
+            - [Doubtfire Web](#doubtfire-web)
+            - [Doubtfire API](#doubtfire-api)
+        - [Executing rake or grunt tasks within the Docker container](#executing-rake-or-grunt-tasks-within-the-docker-container)
+    - [PDF Generation Prerequisites](#pdf-generation-prerequisites)
+        - [Installing LaTeX on a Docker container](#installing-latex-on-a-docker-container)
+
+<!-- /TOC -->
+
 # Getting started via Docker
 
 ## 1. Install Docker
