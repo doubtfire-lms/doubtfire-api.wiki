@@ -7,8 +7,8 @@
 - [2. Install Postgres](#2-install-postgres)
 - [3. Install native tools](#3-install-native-tools)
 - [4. Install Doubtfire API dependencies](#4-install-doubtfire-api-dependencies)
-- [5. Create and populate Doubtfire](#6-create-and-populate-doubtfire)
-- [Generating PDFs](#generating-pdfs)
+- [5. Create and populate Doubtfire](#5-create-and-populate-doubtfire)
+- [6. Install LaTeX to generate PDFs](#6-install-latex-to-generate-pdfs)
 
 <!-- /TOC -->
 
@@ -125,7 +125,7 @@ $ rbenv rehash
 $ bundle install --without production
 ```
 
-# 6. Create and populate Doubtfire
+# 5. Create and populate Doubtfire
 
 Whilst still in the Doubtfire API project root, execute:
 
@@ -139,6 +139,6 @@ You can choose to populate the database with some fake test data using:
 $ rake db:populate
 ```
 
-# Generating PDFs
+# 6. Install LaTeX to generate PDFs
 
-See: [Generating PDFs] (https://github.com/doubtfire-lms/doubtfire-api/wiki/Generating-PDFs)
+Follow the [[Generating PDFs]] guide to assist with installing LaTeX to generate PDFs. This step is optional unless you wish to generate PDF submissions.
