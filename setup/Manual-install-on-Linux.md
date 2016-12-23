@@ -1,4 +1,4 @@
-# Contents
+## Contents
 
 - [1. Install rbenv and ruby-build](#1-install-rbenv-and-ruby-build)
 - [2. Install Postgres](#2-install-postgres)
