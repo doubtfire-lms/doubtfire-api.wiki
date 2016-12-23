@@ -7,9 +7,7 @@
 - [2. Install Postgres](#2-install-postgres)
 - [3. Install native tools](#3-install-native-tools)
 - [4. Install Doubtfire API dependencies](#4-install-doubtfire-api-dependencies)
-- [5. Bundle resolutions](#5-bundle-resolutions)
-    - [ruby-filemagic](#ruby-filemagic)
-- [6. Create and populate Doubtfire](#6-create-and-populate-doubtfire)
+- [5. Create and populate Doubtfire](#6-create-and-populate-doubtfire)
 - [Generating PDFs](#generating-pdfs)
 
 <!-- /TOC -->
@@ -126,37 +124,6 @@ $ gem install bundler
 $ rbenv rehash
 $ bundle install --without production
 ```
-
-# 5. Bundle resolutions
-
-You may encounter issues when trying to install bundle dependencies.
-
-## ruby-filemagic
-
-The `ruby-filemagic` gem cannot find `libmagic` libraries when compiling with native extensions:
-
-```
-Installing ruby-filemagic 0.6.0 with native extensions
-
-Gem::Installer::ExtensionBuildError: ERROR: Failed to build gem native extension.
-
-    /Users/[User]/.rbenv/versions/2.3.1/bin/ruby extconf.rb
-checking for magic_open() in -lmagic... no
-checking for magic.h... no
-*** ERROR: missing required library to compile this module
-*** extconf.rb failed ***
-Could not create Makefile due to some reason, probably lack of necessary
-libraries and/or headers.  Check the mkmf.log file for more details.  You may
-need configuration options.
-```
-
-To resolve, add the following to your global bundle config:
-
-```
-$ bundle config build.ruby-filemagic --with-magic-include=/usr/local/include --with-magic-lib=/usr/lib
-```
-
-Then try installing dependencies again.
 
 # 6. Create and populate Doubtfire
 
