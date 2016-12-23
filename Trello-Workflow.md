@@ -1,8 +1,7 @@
-# Table of Contents
+# Contents
 
 <!-- TOC -->
 
-- [Table of Contents](#table-of-contents)
 - [Boards](#boards)
     - [Doubtfire Backlog Board](#doubtfire-backlog-board)
     - [General Development](#general-development)
