@@ -1,8 +1,9 @@
-# Table of Contents
+This document guides as a way to execute basic exploratory testing of Doubtfire during major API/UI updates. You can duplicate this Markdown file and check off each feature as you go.
+
+# Contents
 
 <!-- TOC -->
 
-- [Table of Contents](#table-of-contents)
 - [Unit Administration](#unit-administration)
     - [Creating a new unit](#creating-a-new-unit)
     - [Modify existing unit](#modify-existing-unit)
@@ -27,8 +28,6 @@
     - [Portfolio Generation](#portfolio-generation)
 
 <!-- /TOC -->
-
-This document guides as a way to execute basic exploratory testing of Doubtfire during major API/UI updates. You can duplicate this Markdown file and check off each feature as you go.
 
 # Unit Administration
 
