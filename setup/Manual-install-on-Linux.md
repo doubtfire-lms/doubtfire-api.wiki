@@ -10,7 +10,6 @@
 - [5. Bundle resolutions](#5-bundle-resolutions)
     - [ruby-filemagic](#ruby-filemagic)
 - [6. Create and populate Doubtfire](#6-create-and-populate-doubtfire)
-    - [Database Population](#database-population)
 - [Generating PDFs](#generating-pdfs)
 
 <!-- /TOC -->
@@ -160,8 +159,6 @@ $ bundle config build.ruby-filemagic --with-magic-include=/usr/local/include --w
 Then try installing dependencies again.
 
 # 6. Create and populate Doubtfire
-
-## Database Population
 
 Whilst still in the Doubtfire API project root, execute:
 
