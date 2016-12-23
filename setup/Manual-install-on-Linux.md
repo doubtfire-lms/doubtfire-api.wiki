@@ -1,8 +1,5 @@
-# Table of Contents
+# Contents
 
-<!-- TOC -->
-
-- [Table of Contents](#table-of-contents)
 - [1. Install rbenv and ruby-build](#1-install-rbenv-and-ruby-build)
 - [2. Install Postgres](#2-install-postgres)
 - [3. Install native tools](#3-install-native-tools)
@@ -10,9 +7,7 @@
 - [5. Create and populate Doubtfire](#5-create-and-populate-doubtfire)
 - [6. Install LaTeX to generate PDFs](#6-install-latex-to-generate-pdfs)
 
-<!-- /TOC -->
-
-# 1. Install rbenv and ruby-build
+## 1. Install rbenv and ruby-build
 
 Install [rbenv](https://github.com/sstephenson/rbenv) and ruby-build:
 
@@ -43,7 +38,7 @@ $ sudo apt-get install -y libreadline-dev
 $ rbenv install 2.3.1
 ```
 
-# 2. Install Postgres
+## 2. Install Postgres
 
 Install [Postgres](http://www.postgresql.org/download/linux/):
 
@@ -72,7 +67,7 @@ Create the Doubfire user the following at the Postgres prompt:
 CREATE ROLE itig WITH CREATEDB PASSWORD 'd872$dh' LOGIN;
 ```
 
-# 3. Install native tools
+## 3. Install native tools
 
 Install `imagemagick`, `libmagic` and `ghostscript`. You will also need to
 install the Python `pygments` package:
@@ -85,7 +80,7 @@ $ sudo apt-get install ghostscript \
                        python-pygments
 ```
 
-# 4. Install Doubtfire API dependencies
+## 4. Install Doubtfire API dependencies
 
 Clone project and change your working directory to the api:
 
@@ -125,7 +120,7 @@ $ rbenv rehash
 $ bundle install --without production
 ```
 
-# 5. Create and populate Doubtfire
+## 5. Create and populate Doubtfire
 
 Whilst still in the Doubtfire API project root, execute:
 
@@ -139,6 +134,6 @@ You can choose to populate the database with some fake test data using:
 $ rake db:populate
 ```
 
-# 6. Install LaTeX to generate PDFs
+## 6. Install LaTeX to generate PDFs
 
 Follow the [[Generating PDFs]] guide to assist with installing LaTeX to generate PDFs. This step is optional unless you wish to generate PDF submissions.
