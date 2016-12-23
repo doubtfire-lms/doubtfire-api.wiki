@@ -1,9 +1,8 @@
-# Table of Contents
+# Contents
 
 <!-- TOC -->
 
-- [Table of Contents](#table-of-contents)
-- [MacOS](#macos)
+- [macOS](#macos)
     - [Bundle resolutions](#bundle-resolutions)
         - [eventmachine](#eventmachine)
         - [pg](#pg)
@@ -14,7 +13,7 @@
 
 <!-- /TOC -->
 
-# MacOS
+# macOS
 
 ## Bundle resolutions
 
