@@ -9,7 +9,7 @@
 - [4. Install native tools](#4-install-native-tools)
 - [5. Install Doubtfire API dependencies](#5-install-doubtfire-api-dependencies)
 - [6. Create and populate Doubtfire](#6-create-and-populate-doubtfire)
-- [Generating PDFs](#generating-pdfs)
+- [7. Install LaTeX to generate PDFs](#7-install-latex-to-generate-pdfs)
 
 <!-- /TOC -->
 
@@ -137,6 +137,6 @@ You can choose to populate the database with some fake test data using:
 $ rake db:populate
 ```
 
-# Generating PDFs
+# 7. Install LaTeX to generate PDFs
 
-See: [Generating PDFs] (https://github.com/doubtfire-lms/doubtfire-api/wiki/Generating-PDFs)
+Follow the [[Generating PDFs]] guide to assist with installing LaTeX to generate PDFs. This step is optional unless you wish to generate PDF submissions.
