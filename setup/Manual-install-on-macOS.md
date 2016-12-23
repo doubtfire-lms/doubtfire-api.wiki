@@ -9,7 +9,6 @@
 - [4. Install native tools](#4-install-native-tools)
 - [5. Install Doubtfire API dependencies](#5-install-doubtfire-api-dependencies)
 - [6. Create and populate Doubtfire](#6-create-and-populate-doubtfire)
-    - [Database Population](#database-population)
 - [Generating PDFs](#generating-pdfs)
 
 <!-- /TOC -->
@@ -125,8 +124,6 @@ $ bundle install --without production replica
 ```
 
 # 6. Create and populate Doubtfire
-
-## Database Population
 
 Whilst still in the Doubtfire API project root, execute:
 
