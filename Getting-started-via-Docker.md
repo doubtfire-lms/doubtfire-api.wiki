@@ -1,5 +1,3 @@
-# Getting started via Docker
-
 ## Contents
 
 - [1. Install Docker](#1-install-docker)
