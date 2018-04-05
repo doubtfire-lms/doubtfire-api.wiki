@@ -104,10 +104,23 @@ need configuration options.
 To resolve, add the following to your global bundle config:
 
 ```
-$ bundle config build.ruby-filemagic --with-magic-include=/usr/local/include --with-magic-lib=/usr/local/opt/libmagic/lib
+$ export PKG_CONFIG_PATH="/usr/local/opt/imagemagick@6/lib/pkgconfig:$PKG_CONFIG_PATH"
+$ bundle config build.ruby-filemagic --with-magic-include=/usr/local/opt/imagemagick@6/include --with-magic-lib=/usr/local/opt/imagemagick@6/lib
 ```
 
 Then try installing dependencies again.
+
+Sometimes, the locations of `include`, `lib` and the `pkgconfig` change. Ensure your variables are up to date by running `brew info imagemagick@6`:
+
+```
+For compilers to find this software you may need to set:
+    LDFLAGS:  -L/usr/local/opt/imagemagick@6/lib
+    CPPFLAGS: -I/usr/local/opt/imagemagick@6/include
+For pkg-config to find this software you may need to set:
+    PKG_CONFIG_PATH: /usr/local/opt/imagemagick@6/lib/pkgconfig
+```
+
+As you can see, our variables in the installation above match the variables provided in this command.
 
 # Linux
 
