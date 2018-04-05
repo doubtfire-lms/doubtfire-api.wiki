@@ -66,10 +66,10 @@ CREATE ROLE itig WITH CREATEDB PASSWORD 'd872$dh' LOGIN;
 
 ## 4. Install native tools
 
-Install `imagemagick`, `libmagic` and `ghostscript` using Homebrew:
+Install `imagemagick` at version 6, `libmagic` and `ghostscript` using Homebrew:
 
 ```
-$ brew install imagemagick libmagic ghostscript
+$ brew install imagemagick@6 libmagic ghostscript
 ```
 
 You will also need to install the Python `pygments` package:
