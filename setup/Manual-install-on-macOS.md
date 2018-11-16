@@ -70,6 +70,7 @@ Install `imagemagick` at version 6, `libmagic` and `ghostscript` using Homebrew:
 
 ```
 $ brew install imagemagick@6 libmagic ghostscript
+$ brew link imagemagick@6 --force
 ```
 
 You will also need to install the Python `pygments` package:
