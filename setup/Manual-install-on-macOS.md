@@ -115,7 +115,7 @@ Then install Doubtfire API dependencies using [bundler](http://bundler.io):
 ```
 $ gem install bundler
 $ rbenv rehash
-$ bundle install --without production replica
+$ bundle install --without production replica staging
 ```
 
 ## 6. Create and populate Doubtfire
