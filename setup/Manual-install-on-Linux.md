@@ -110,13 +110,13 @@ $ bundle install --without production replica staging
 Whilst still in the Doubtfire API project root, execute:
 
 ```
-$ rake db:create
+$ bundle exec rake db:create
 ```
 
 You can choose to populate the database with some fake test data using:
 
 ```
-$ rake db:populate
+$ bundle exec rake db:populate
 ```
 
 ## 6. Install LaTeX to generate PDFs
