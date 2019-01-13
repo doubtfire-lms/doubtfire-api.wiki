@@ -1,0 +1,10 @@
+* `[Supporting better formative feedback in task-oriented portfolio assessment](https://www.researchgate.net/publication/322412672_Supporting_better_formative_feedback_in_task-oriented_portfolio_assessment)`
+[Focusing on learning through constructive alignment with task-oriented portfolio assessment](https://www.researchgate.net/publication/315588865_Focusing_on_learning_through_constructive_alignment_with_task-oriented_portfolio_assessment)
+[User Perceptions of Using an Open Learner Model Visualisation Tool for Facilitating Self-regulated Learning](https://www.researchgate.net/publication/313020758_User_Perceptions_of_Using_an_Open_Learner_Model_Visualisation_Tool_for_Facilitating_Self-regulated_Learning)
+[Developing assessment criteria for portfolio assessed introductory programming](https://www.researchgate.net/publication/261489321_Developing_assessment_criteria_for_portfolio_assessed_introductory_programming)
+[Examining student progress in portfolio assessed introductory programming](https://www.researchgate.net/publication/261489323_Examining_student_progress_in_portfolio_assessed_introductory_programming)
+[Factors Influencing Student Learning in Portfolio Assessed Introductory Programming](https://www.researchgate.net/publication/272092805_Factors_Influencing_Student_Learning_in_Portfolio_Assessed_Introductory_Programming)
+[Helping students track learning progress using burn down charts](https://www.researchgate.net/publication/261317811_Helping_students_track_learning_progress_using_burn_down_charts)
+[Agile development spikes applied to computer science education](https://www.researchgate.net/publication/261164165_Agile_development_spikes_applied_to_computer_science_education)
+[Examining student reflections from a constructively aligned introductory programming unit](https://www.researchgate.net/publication/266476334_Examining_student_reflections_from_a_constructively_aligned_introductory_programming_unit)
+[Toward constructive alignment with portfolio assessment for introductory programming](https://www.researchgate.net/publication/261077903_Toward_constructive_alignment_with_portfolio_assessment_for_introductory_programming)
