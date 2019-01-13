@@ -1,4 +1,4 @@
-* `[Supporting better formative feedback in task-oriented portfolio assessment](https://www.researchgate.net/publication/322412672_Supporting_better_formative_feedback_in_task-oriented_portfolio_assessment)`
+* [Supporting better formative feedback in task-oriented portfolio assessment](https://www.researchgate.net/publication/322412672_Supporting_better_formative_feedback_in_task-oriented_portfolio_assessment)
 [Focusing on learning through constructive alignment with task-oriented portfolio assessment](https://www.researchgate.net/publication/315588865_Focusing_on_learning_through_constructive_alignment_with_task-oriented_portfolio_assessment)
 [User Perceptions of Using an Open Learner Model Visualisation Tool for Facilitating Self-regulated Learning](https://www.researchgate.net/publication/313020758_User_Perceptions_of_Using_an_Open_Learner_Model_Visualisation_Tool_for_Facilitating_Self-regulated_Learning)
 [Developing assessment criteria for portfolio assessed introductory programming](https://www.researchgate.net/publication/261489321_Developing_assessment_criteria_for_portfolio_assessed_introductory_programming)
