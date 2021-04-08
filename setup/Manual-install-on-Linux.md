@@ -12,7 +12,7 @@
 Make sure you have git installed, along with a C compiler. For example:
 
 ```bash
-sudo apt-get install -y git build-essentials libssl-dev zlib1g-dev
+sudo apt-get install -y git build-essentials
 ```
 
 
@@ -32,40 +32,37 @@ exec $SHELL
 
 _note_: if you're using zsh (with tools like [Oh-My-Zsh](http://ohmyz.sh)), add to your `.zshrc`:
 
-```
-$ echo 'export PATH="$HOME/.rbenv/bin:$PATH"' >> ~/.zshrc
-$ echo 'eval "$(rbenv init -)"' >> ~/.zshrc
-$ echo 'export PATH="$HOME/.rbenv/plugins/ruby-build/bin:$PATH"' >> ~/.zshrc
+```bash
+echo 'export PATH="$HOME/.rbenv/bin:$PATH"' >> ~/.zshrc
+echo 'eval "$(rbenv init -)"' >> ~/.zshrc
+echo 'export PATH="$HOME/.rbenv/plugins/ruby-build/bin:$PATH"' >> ~/.zshrc
 ```
 
 Now install Ruby v2.3.1:
 
-```
-$ sudo apt-get install -y libreadline-dev
-$ rbenv install 2.3.1
+```bash
+sudo apt-get install -y libssl-dev zlib1g-dev libreadline-dev
+rbenv install 2.3.1
 ```
 
 ## 2. Install Postgres
 
 Install [Postgres](http://www.postgresql.org/download/linux/):
 
-```
-$  sudo apt-get install postgresql \
-                        postgresql-contrib \
-                        libpq-dev
+```bash
+sudo apt-get install postgresql \
+                     postgresql-contrib \
+                     libpq-dev
 ```
 
 Ensure `pg_config` is on the `PATH`, and then login to Postgres. You will need to locate where `apt-get` has installed your  Postgres binary and add this to your `PATH`. You can use `whereis psql` for that, but ensure you add the directory and not the executable to the path
 
-```
-$ whereis pqsl
-
-/usr/bin/psql
-
-$ export PATH=/usr/bin:$PATH
-$ sudo -u postgres createuser --superuser $USER
-$ sudo -u postgres createdb $USER
-$ psql
+```bash
+whereis pqsl
+export PATH=/usr/bin:$PATH
+sudo -u postgres createuser --superuser $USER
+sudo -u postgres createdb $USER
+psql
 ```
 
 Create the Doubfire user the following at the Postgres prompt:
@@ -79,37 +76,29 @@ CREATE ROLE itig WITH CREATEDB PASSWORD 'd872$dh' LOGIN;
 Install `imagemagick`, `libmagic` and `ghostscript`. You will also need to
 install the Python `pygments` package:
 
-```
-$ sudo apt-get install ghostscript \
-                       imagemagick \
-                       libmagickwand-dev \
-                       libmagic-dev \
-                       python-pygments
+```bash
+sudo apt-get install ghostscript \
+                     imagemagick \
+                     libmagickwand-dev \
+                     libmagic-dev \
+                     python-pygments
 ```
 
 ## 4. Install Doubtfire API dependencies
 
 Clone project and change your working directory to the api:
 
-```
-$ git clone https://github.com/doubtfire-lms/doubtfire-api.git
-$ cd ./doubtfire-api
-```
-
-Set up [overcommit](https://github.com/brigade/overcommit) and install hooks:
-
-```
-$ gem install overcommit
-$ rbenv rehash
-$ overcommit --install
+```bash
+git clone https://github.com/doubtfire-lms/doubtfire-api.git
+cd ./doubtfire-api
 ```
 
 Then install Doubtfire API dependencies using [bundler](http://bundler.io):
 
-```
-$ gem install bundler
-$ rbenv rehash
-$ bundle install --without production replica staging
+```bash
+gem install bundler
+rbenv rehash
+bundle install --without production replica staging
 ```
 
 ## 5. Create and populate Doubtfire
@@ -117,13 +106,13 @@ $ bundle install --without production replica staging
 Whilst still in the Doubtfire API project root, execute:
 
 ```
-$ bundle exec rake db:create
+bundle exec rake db:create
 ```
 
 You can choose to populate the database with some fake test data using:
 
 ```
-$ bundle exec rake db:populate
+bundle exec rake db:populate
 ```
 
 ## 6. Install LaTeX to generate PDFs
