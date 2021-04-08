@@ -81,7 +81,7 @@ sudo apt-get install ghostscript \
                      imagemagick \
                      libmagickwand-dev \
                      libmagic-dev \
-                     python-pygments
+                     python3-pygments
 ```
 
 ## 4. Install Doubtfire API dependencies
