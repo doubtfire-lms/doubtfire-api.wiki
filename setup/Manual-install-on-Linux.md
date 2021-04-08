@@ -38,11 +38,11 @@ echo 'eval "$(rbenv init -)"' >> ~/.zshrc
 echo 'export PATH="$HOME/.rbenv/plugins/ruby-build/bin:$PATH"' >> ~/.zshrc
 ```
 
-Now install Ruby v2.3.1:
+Now install Ruby v2.6.6:
 
 ```bash
 sudo apt-get install -y libssl-dev zlib1g-dev libreadline-dev
-rbenv install 2.3.1
+rbenv install 2.6.6
 ```
 
 ## 2. Install Postgres
