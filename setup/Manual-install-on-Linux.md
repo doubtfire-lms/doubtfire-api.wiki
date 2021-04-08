@@ -9,21 +9,28 @@
 
 ## 1. Install rbenv and ruby-build
 
+Make sure you have git installed, along with a C compiler. For example:
+
+```bash
+sudo apt-get install -y git build-essentials libssl-dev zlib1g-dev
+```
+
+
 Install [rbenv](https://github.com/sstephenson/rbenv) and ruby-build:
 
-```
-$ cd ~
-$ git clone git://github.com/sstephenson/rbenv.git .rbenv
-$ echo 'export PATH="$HOME/.rbenv/bin:$PATH"' >> ~/.bashrc
-$ echo 'eval "$(rbenv init -)"' >> ~/.bashrc
-$ exec $SHELL
-$
-$ git clone git://github.com/sstephenson/ruby-build.git ~/.rbenv/plugins/ruby-build
-$ echo 'export PATH="$HOME/.rbenv/plugins/ruby-build/bin:$PATH"' >> ~/.bashrc
-$ exec $SHELL
+```bash
+cd ~
+git clone git://github.com/sstephenson/rbenv.git .rbenv
+echo 'export PATH="$HOME/.rbenv/bin:$PATH"' >> ~/.bashrc
+echo 'eval "$(rbenv init -)"' >> ~/.bashrc
+exec $SHELL
+
+git clone git://github.com/sstephenson/ruby-build.git ~/.rbenv/plugins/ruby-build
+echo 'export PATH="$HOME/.rbenv/plugins/ruby-build/bin:$PATH"' >> ~/.bashrc
+exec $SHELL
 ```
 
-_note_: if you're using [Oh-My-Zsh](http://ohmyz.sh), add to your `.zshrc`:
+_note_: if you're using zsh (with tools like [Oh-My-Zsh](http://ohmyz.sh)), add to your `.zshrc`:
 
 ```
 $ echo 'export PATH="$HOME/.rbenv/bin:$PATH"' >> ~/.zshrc
