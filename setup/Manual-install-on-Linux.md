@@ -9,10 +9,11 @@
 
 ## 1. Install rbenv and ruby-build
 
-Make sure you have git installed, along with a C compiler. For example:
+Make sure you have git installed, along with a C compiler, and a few other tools you will need. For example:
 
 ```bash
-sudo apt-get install -y git build-essentials
+sudo apt update
+sudo apt-get install -y git build-essentials git curl python
 ```
 
 
@@ -23,7 +24,6 @@ cd ~
 git clone git://github.com/sstephenson/rbenv.git .rbenv
 echo 'export PATH="$HOME/.rbenv/bin:$PATH"' >> ~/.bashrc
 echo 'eval "$(rbenv init -)"' >> ~/.bashrc
-exec $SHELL
 
 git clone git://github.com/sstephenson/ruby-build.git ~/.rbenv/plugins/ruby-build
 echo 'export PATH="$HOME/.rbenv/plugins/ruby-build/bin:$PATH"' >> ~/.bashrc
@@ -38,11 +38,11 @@ echo 'eval "$(rbenv init -)"' >> ~/.zshrc
 echo 'export PATH="$HOME/.rbenv/plugins/ruby-build/bin:$PATH"' >> ~/.zshrc
 ```
 
-Now install Ruby v2.6.6:
+Now install Ruby v2.6.7:
 
 ```bash
 sudo apt-get install -y libssl-dev zlib1g-dev libreadline-dev
-rbenv install 2.6.6
+rbenv install 2.6.7
 ```
 
 ## 2. Install Postgres
@@ -96,7 +96,7 @@ cd ./doubtfire-api
 Then install Doubtfire API dependencies using [bundler](http://bundler.io):
 
 ```bash
-gem install bundler
+gem install bundler -v1.17
 rbenv rehash
 bundle install --without production replica staging
 ```
